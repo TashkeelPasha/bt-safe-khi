@@ -1,0 +1,47 @@
+name: bluetooth_messenger
+description: Simple Bluetooth messaging app like WhatsApp but using Bluetooth only
+
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.0.0 <4.0.0"
+  flutter: ">=3.22.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # Bluetooth Communication
+  flutter_bluetooth_serial: ^0.4.0
+  permission_handler: ^11.3.1
+
+  # Location Services
+  geolocator: ^13.0.1
+  geocoding: ^3.0.0
+
+  # Maps (Free - OpenStreetMap based)
+  flutter_map: ^7.0.2
+  latlong2: ^0.9.1
+  cached_network_image: ^3.4.1
+
+  # UI & State Management
+  provider: ^6.1.2
+  shared_preferences: ^2.3.2
+
+  # Utilities
+  intl: ^0.19.0
+  uuid: ^4.5.1
+
+  # Icons
+  cupertino_icons: ^1.0.8
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/maps/karachi/karachi.mbtiles
